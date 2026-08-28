@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% block title %}Inicio - Biblioteca{% endblock %}
+
+{% block content %}
+<div class="text-center my-5">
+    <h1 class="display-4">Bienvenido a la Biblioteca</h1>
+    <p class="lead">Sistema de gestión de libros sin base de datos</p>
+    <hr class="my-4">
+    <div class="d-flex gap-3 justify-content-center">
+        <a href="{% url 'lista_libros' %}" class="btn btn-primary btn-lg">Ver Catálogo</a>
+        <a href="{% url 'crear_libro' %}" class="btn btn-success btn-lg">Agregar Libro</a>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">📖 Catálogo</h5>
+                <p class="card-text">Explora los libros disponibles en la biblioteca</p>
+                <a href="{% url 'lista_libros' %}" class="btn btn-outline-primary">Ver libros</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">➕ Agregar</h5>
+                <p class="card-text">Registra un nuevo libro en el catálogo</p>
+                <a href="{% url 'crear_libro' %}" class="btn btn-outline-success">Agregar libro</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">ℹ️ Información</h5>
+                <p class="card-text">Los datos se almacenan en memoria y se pierden al reiniciar el servidor</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
