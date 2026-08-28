@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Biblioteca - Laboratorio Django
 
 ## Problemática (Ejercicio 1)
@@ -95,3 +96,6 @@ templates/
 
 ## Autor
 Equipo de laboratorio - Django MVT
+=======
+# LAB-02-Django
+>>>>>>> c3efee1f304dc00e03c14502f32fceb0198aa29c
